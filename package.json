@@ -16,6 +16,9 @@
     "seed": "npm --workspace server run seed",
     "typecheck": "npm --workspace server run typecheck && npm --workspace web run typecheck"
   },
+  "dependencies": {
+    "@vercel/analytics": "^1.4.1"
+  },
   "devDependencies": {
     "concurrently": "^9.2.1"
   },
